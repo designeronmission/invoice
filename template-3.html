@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tax Invoice Template</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            position: relative;
+        }
+
+        .container {
+            background-color: #ffffff;
+            position: relative;
+            width: 1440px;
+            margin: 0 auto;
+        }
+
+        .group-626 {
+            position: absolute;
+            left: 50%;
+            top: 144px;
+            transform: translateX(-50%);
+        }
+
+        .header-line {
+            position: absolute;
+            height: 40px;
+            left: 32px;
+            top: 392px;
+            width: 1037px;
+        }
+
+        .header-line svg {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .amounts-box {
+            position: absolute;
+            height: 40px;
+            left: 706px;
+            top: 663px;
+            width: 363px;
+        }
+
+        .amounts-box svg {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+
+        .bill-to-header {
+            position: absolute;
+            background-color: #e1e6f6;
+            height: 38px;
+            left: 32px;
+            top: 255px;
+            width: 1037px;
+        }
+
+        .bill-to-text {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 62px;
+            top: 268px;
+            white-space: pre;
+        }
+
+        .table-header-number {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 61px;
+            top: 403px;
+            white-space: pre;
+        }
+
+        .table-header-item {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 210px;
+            top: 403px;
+            white-space: pre;
+        }
+
+        .table-header-hsn {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 445px;
+            top: 403px;
+            width: 73px;
+        }
+
+        .table-header-quantity {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 608px;
+            top: 403px;
+            width: 66px;
+        }
+
+        .table-header-price {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 764px;
+            top: 403px;
+            width: 77px;
+        }
+
+        .table-header-amount {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 961px;
+            top: 403px;
+            width: 62px;
+        }
+
+        .invoice-details-header {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 947px;
+            top: 265px;
+            white-space: pre;
+        }
+
+        .main-border {
+            position: relative;
+            height: 740px;
+            left: 550px;
+            top: 144px;
+            transform: translateX(-50%);
+            width: 1066px;
+            border: 1px solid #e1e1e1;
+        }
+
+        .bill-to-section {
+            position: absolute;
+            background-color: #e1e6f6;
+            height: 58px;
+            left: 32px;
+            top: 161px;
+            width: 674px;
+        }
+
+        .invoice-details-section {
+            position: absolute;
+            background-color: #e1e6f6;
+            height: 58px;
+            left: 913px;
+            top: 161px;
+            width: 156px;
+        }
+
+        .table-border {
+            position: absolute;
+            height: 363px;
+            left: 32px;
+            top: 293px;
+            width: 1037px;
+            border: 1px solid #e1e1e1;
+        }
+
+        .amounts-border {
+            position: absolute;
+            height: 152px;
+            left: 706px;
+            top: 703px;
+            width: 363px;
+            border: 1px solid #e1e1e1;
+        }
+
+        .guru-text {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 15px;
+            color: #000000;
+            left: 62px;
+            top: 329px;
+            white-space: pre;
+        }
+
+        .invoice-number {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 15px;
+            color: #000000;
+            left: 963px;
+            top: 316px;
+            white-space: pre;
+        }
+
+        .invoice-date {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 15px;
+            color: #000000;
+            left: 932px;
+            top: 342px;
+            white-space: pre;
+        }
+
+        .total-line {
+            position: absolute;
+            left: 32.5px;
+            top: 622.5px;
+            width: 1036.5px;
+            height: 1px;
+            border-top: 1px solid #e1e1e1;
+        }
+
+        .total-text {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 234px;
+            top: 632px;
+            white-space: pre;
+        }
+
+        .total-amount {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 1006px;
+            top: 633px;
+            white-space: pre;
+        }
+
+        .amounts-total {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 729px;
+            top: 721px;
+            white-space: pre;
+        }
+
+        .balance-text {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 730px;
+            top: 820px;
+            white-space: pre;
+        }
+
+        .authorized-signatory {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 233px;
+            top: 820px;
+            white-space: pre;
+        }
+
+        .amounts-header {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 729px;
+            top: 674px;
+            white-space: pre;
+        }
+
+        .amounts-total-value {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 962px;
+            top: 721px;
+            white-space: pre;
+        }
+
+        .balance-value {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 962px;
+            top: 820px;
+            white-space: pre;
+        }
+
+        .received-text {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 15px;
+            color: #000000;
+            left: 729px;
+            top: 759px;
+            white-space: pre;
+        }
+
+        .received-value {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            font-size: 15px;
+            color: #000000;
+            left: 1007px;
+            top: 759px;
+            white-space: pre;
+        }
+
+        .amounts-line {
+            position: absolute;
+            left: 707px;
+            top: 805px;
+            width: 362px;
+            height: 1px;
+            border-top: 1px solid #e1e1e1;
+        }
+
+        .vertical-line-1 {
+            position: absolute;
+            left: 114.25px;
+            top: 393px;
+            width: 1px;
+            height: 263px;
+            border-left: 1px solid #e1e1e1;
+        }
+
+        .vertical-line-2 {
+            position: absolute;
+            left: 390.25px;
+            top: 393px;
+            width: 1px;
+            height: 263px;
+            border-left: 1px solid #e1e1e1;
+        }
+
+        .vertical-line-3 {
+            position: absolute;
+            left: 571.25px;
+            top: 392px;
+            width: 1px;
+            height: 263px;
+            border-left: 1px solid #e1e1e1;
+        }
+
+        .vertical-line-4 {
+            position: absolute;
+            left: 706.25px;
+            top: 392px;
+            width: 1px;
+            height: 263px;
+            border-left: 1px solid #e1e1e1;
+        }
+
+        .vertical-line-5 {
+            position: absolute;
+            left: 885.25px;
+            top: 393px;
+            width: 1px;
+            height: 263px;
+            border-left: 1px solid #e1e1e1;
+        }
+
+        .row-bg-1 {
+            position: absolute;
+            background-color: #f2f5ff;
+            height: 31px;
+            left: 220px;
+            top: 599px;
+            width: 1037px;
+        }
+
+        .row-bg-2 {
+            position: absolute;
+            background-color: #f2f5ff;
+            height: 31px;
+            left: 220px;
+            top: 660px;
+            width: 1037px;
+        }
+
+        .row-bg-3 {
+            position: absolute;
+            background-color: #f2f5ff;
+            height: 31px;
+            left: 220px;
+            top: 730px;
+            width: 1037px;
+        }
+
+        .tax-invoice-title {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 24px;
+            color: #000000;
+            right: 379px;
+            top: 318px;
+            white-space: pre;
+        }
+
+        .company-logo-box {
+            position: relative;
+            background-color: #e1e6f6;
+            height: 98px;
+            left: 200px;
+            border-radius: 10px;
+            top: 152px;
+            width: 299px;
+            border: 1px solid #b8c9ff;
+        }
+
+        .company-logo-text {
+            position: absolute;
+            font-family: 'Inter', sans-serif;
+            font-weight: 600;
+            font-size: 15px;
+            color: #000000;
+            left: 294px;
+            top: 194px;
+            white-space: pre;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row-bg-1"></div>
+        <div class="row-bg-2"></div>
+        <div class="row-bg-3"></div>
+
+        <div class="tax-invoice-title">Tax Invoice</div>
+
+        <div class="group-626">
+            <div class="header-line">
+                <svg fill="none" preserveAspectRatio="none" viewBox="0 0 1037 40">
+                    <path d="M1037 0H0V40H1037V0Z" fill="#E1E6F6" />
+                </svg>
+            </div>
+
+            <div class="amounts-box">
+                <svg fill="none" preserveAspectRatio="none" viewBox="0 0 363 40">
+                    <path d="M363 0H0V40H363V0Z" fill="#E1E6F6" />
+                </svg>
+            </div>
+
+            <div class="bill-to-header"></div>
+
+            <div class="bill-to-text">Bill To </div>
+
+            <div class="table-header-number">#</div>
+            <div class="table-header-item">Item Name</div>
+            <div class="table-header-hsn">HSN/SAC</div>
+            <div class="table-header-quantity">Quantity</div>
+            <div class="table-header-price">Price/Unit</div>
+            <div class="table-header-amount">Amount</div>
+
+            <div class="invoice-details-header">Invoice Details</div>
+
+            <div class="main-border"></div>
+
+            <div class="bill-to-section"></div>
+            <div class="invoice-details-section"></div>
+
+            <div class="table-border"></div>
+            <div class="amounts-border"></div>
+
+            <div class="guru-text">Guru</div>
+            <div class="invoice-number">Invoice No:3</div>
+            <div class="invoice-date">Date:05.08.2025</div>
+
+            <div class="total-line"></div>
+            <div class="total-text">Total</div>
+            <div class="total-amount">₹0.00</div>
+
+            <div class="amounts-total">Total</div>
+            <div class="balance-text">Balance</div>
+            <div class="authorized-signatory">Authorized Signatory</div>
+            <div class="amounts-header">Amounts</div>
+            <div class="amounts-total-value">₹00,000.00</div>
+            <div class="balance-value">₹50,000.00</div>
+
+            <div class="received-text">Received</div>
+            <div class="received-value">₹0.00</div>
+
+            <div class="amounts-line"></div>
+
+            <div class="vertical-line-1"></div>
+            <div class="vertical-line-2"></div>
+            <div class="vertical-line-3"></div>
+            <div class="vertical-line-4"></div>
+            <div class="vertical-line-5"></div>
+        </div>
+
+        <div class="company-logo-box"></div>
+        <div class="company-logo-text">Company Logo</div>
+    </div>
+</body>
+
+</html>

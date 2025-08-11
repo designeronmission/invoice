@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tax Invoice</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-size: 14px;
+        }
+        
+        .invoice-container {
+            max-width: 900px;
+            background: white;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+        }
+        
+        .logo-placeholder {
+            height: 64px;
+            border: 2px dashed #6c757d;
+            background-color: #e3f2fd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6c757d;
+            font-size: 12px;
+        }
+        
+        .bill-to-section {
+            background-color: #e3f2fd;
+        }
+        
+        .table-header {
+            background-color: #e3f2fd !important;
+        }
+        
+        .amounts-header {
+            background-color: #e3f2fd;
+            font-weight: 600;
+        }
+        
+        .signature-area {
+            background-color: #e3f2fd;
+            height: 128px;
+            display: flex;
+            align-items: end;
+            justify-content: center;
+        }
+        
+        .invoice-table th,
+        .invoice-table td {
+            border: 1px solid #dee2e6;
+            padding: 12px;
+        }
+        
+        .invoice-table {
+            border-collapse: collapse;
+        }
+        
+        .total-row {
+            border-top: 2px solid #6c757d;
+        }
+        
+        .amounts-box {
+            border: 1px solid #dee2e6;
+        }
+        
+        .amount-item {
+            border-bottom: 1px solid #dee2e6;
+            padding: 8px 16px;
+        }
+        
+        .amount-item:last-child {
+            border-bottom: none;
+        }
+        
+        @media print {
+            body {
+                background-color: white;
+            }
+            
+            .invoice-container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container py-4">
+        <div class="invoice-container mx-auto">
+            <!-- Header -->
+            <div class="text-center py-4 border-bottom">
+                <h1 class="h4 mb-0 fw-bold">Tax Invoice</h1>
+            </div>
+
+            <!-- Logo/Company Info Row -->
+            <div class="row g-3 p-4">
+                <div class="col-md-3">
+                    <div class="logo-placeholder">
+                        Company Logo
+                    </div>
+                </div>
+                <div class="col-md-6"></div>
+                <div class="col-md-3">
+                    <div class="logo-placeholder">
+                        Logo/Info
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bill To and Invoice Details -->
+            <div class="bill-to-section px-4 py-3">
+                <div class="row">
+                    <div class="col-md-8">
+                        <div class="fw-bold mb-2">Bill To</div>
+                        <div class="fw-medium">Guru</div>
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <div class="fw-bold mb-2">Invoice Details</div>
+                        <div class="fw-medium">Invoice No: 3</div>
+                        <div class="fw-medium">Date: 05.08.2025</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Items Table -->
+            <div class="px-4">
+                <table class="table invoice-table mb-0">
+                    <thead>
+                        <tr class="table-header">
+                            <th scope="col" style="width: 48px;">#</th>
+                            <th scope="col">Item Name</th>
+                            <th scope="col" style="width: 96px;">HSN/SAC</th>
+                            <th scope="col" style="width: 96px;">Quantity</th>
+                            <th scope="col" style="width: 112px;">Price/Unit</th>
+                            <th scope="col" style="width: 112px;">Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Empty rows for items -->
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                        </tr>
+                        <!-- Total Row -->
+                        <tr class="total-row">
+                            <td></td>
+                            <td class="fw-bold">Total</td>
+                            <td></td>
+                            <td></td>
+                            <td></td>
+                            <td class="fw-bold">₹0.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Bottom Section -->
+            <div class="row g-4 p-4">
+                <!-- Left side - empty space -->
+                <div class="col-md-8"></div>
+                
+                <!-- Right side - Amounts Summary -->
+                <div class="col-md-4">
+                    <!-- Amounts Header -->
+                    <div class="amounts-header amounts-box border-bottom-0 px-3 py-2">
+                        Amounts
+                    </div>
+                    
+                    <!-- Amounts Details -->
+                    <div class="amounts-box border-top-0">
+                        <div class="amount-item d-flex justify-content-between">
+                            <span class="fw-bold">Total</span>
+                            <span class="fw-bold">₹50,000.00</span>
+                        </div>
+                        <div class="amount-item d-flex justify-content-between">
+                            <span class="fw-medium">Received</span>
+                            <span class="fw-medium">₹0.00</span>
+                        </div>
+                        <div class="amount-item d-flex justify-content-between">
+                            <span class="fw-bold">Balance</span>
+                            <span class="fw-bold">₹50,000.00</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Signature Area -->
+                    <div class="signature-area amounts-box border-top-0">
+                        <div class="text-center fw-bold pb-2">Authorized Signatory</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Border -->
+            <div class="border-top"></div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

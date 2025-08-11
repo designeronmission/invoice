@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Component</title>
+    <link rel="stylesheet" href="invoice-component.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="invoice-wrapper">
+        <div class="invoice-container">
+            <!-- Main Invoice Border -->
+            <div class="invoice-border"></div>
+            
+            <!-- Fintle Logo -->
+            <div class="fintle-logo">
+                <div class="logo-text">
+                    <div class="fintle-brand">Fintle</div>
+                    <div class="smart-accounting">Smart Accounting</div>
+                </div>
+            </div>
+            
+            <!-- Invoice Details -->
+            <div class="invoice-details">
+                <!-- Invoice No -->
+                <div class="detail-row invoice-no-row">
+                    <div class="detail-label">Invoice No:</div>
+                    <div class="detail-value">#23459</div>
+                </div>
+                
+                <!-- Customer -->
+                <div class="detail-row customer-row">
+                    <div class="detail-label">Customer:</div>
+                    <div class="detail-value">Mr. Kalai Selvan</div>
+                </div>
+                
+                <!-- Date -->
+                <div class="detail-row date-row">
+                    <div class="detail-label">Date:</div>
+                    <div class="detail-value">2nd Aug 2025</div>
+                </div>
+            </div>
+            
+            <!-- First Separator -->
+            <div class="separator separator-1"></div>
+            
+            <!-- Table Headers -->
+            <div class="table-headers">
+                <div class="header-item">Item</div>
+                <div class="header-qty">Qty</div>
+                <div class="header-rate">Rate</div>
+                <div class="header-tax">Tax</div>
+                <div class="header-total">Total</div>
+            </div>
+            
+            <!-- Second Separator -->
+            <div class="separator separator-2"></div>
+            
+            <!-- Table Rows -->
+            <div class="table-data">
+                <!-- Television Row -->
+                <div class="data-row television-row">
+                    <div class="data-item">Television</div>
+                    <div class="data-qty">1</div>
+                    <div class="data-rate">₹25,000</div>
+                    <div class="data-tax">10%</div>
+                    <div class="data-total">₹27,500</div>
+                </div>
+                
+                <!-- Mobile Row -->
+                <div class="data-row mobile-row">
+                    <div class="data-item">Mobile</div>
+                    <div class="data-qty">10</div>
+                    <div class="data-rate">₹60,000</div>
+                    <div class="data-tax">10%</div>
+                    <div class="data-total">₹66,000</div>
+                </div>
+                
+                <!-- Smart TV Row -->
+                <div class="data-row smart-tv-row">
+                    <div class="data-item">Smart Tv</div>
+                    <div class="data-qty">1</div>
+                    <div class="data-rate">₹25,000</div>
+                    <div class="data-tax">10%</div>
+                    <div class="data-total">₹27,500</div>
+                </div>
+                
+                <!-- Electronics Row -->
+                <div class="data-row electronics-row">
+                    <div class="data-item">Electronics</div>
+                    <div class="data-qty">10</div>
+                    <div class="data-rate">₹60,000</div>
+                    <div class="data-tax">10%</div>
+                    <div class="data-total">₹66,000</div>
+                </div>
+            </div>
+            
+            <!-- Third Separator -->
+            <div class="separator separator-3"></div>
+            
+            <!-- Calculation Rows -->
+            <div class="calculations">
+                <div class="calc-row subtotal-row">
+                    <div class="calc-label">Subtotal Amount :</div>
+                    <div class="calc-value">₹1,70,000</div>
+                </div>
+                
+                <div class="calc-row shipping-row">
+                    <div class="calc-label">Shipping Charges :</div>
+                    <div class="calc-value">Free</div>
+                </div>
+                
+                <div class="calc-row cgst-row">
+                    <div class="calc-label">10% CGST :</div>
+                    <div class="calc-value">₹8500</div>
+                </div>
+                
+                <div class="calc-row sgst-row">
+                    <div class="calc-label">10% SGST :</div>
+                    <div class="calc-value">₹8500</div>
+                </div>
+            </div>
+            
+            <!-- Dashed Separator -->
+            <div class="dashed-separator"></div>
+            
+            <!-- Total Amount -->
+            <div class="total-amount">
+                <div class="total-label">Total Amount:</div>
+                <div class="total-value">₹1,87,000</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

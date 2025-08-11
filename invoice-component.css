@@ -1,0 +1,380 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #ffffff;
+    padding: 20px;
+    line-height: 0;
+}
+
+.invoice-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.invoice-container {
+    position: relative;
+    width: 339px;
+    height: 449px;
+}
+
+/* Main Invoice Border */
+.invoice-border {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 339px;
+    height: 449px;
+    border: 1px solid #e1e6f6;
+    border-radius: 5px;
+}
+
+/* Fintle Logo */
+.fintle-logo {
+    position: absolute;
+    left: 25px;
+    top: 25px;
+    width: 91px;
+    height: 37px;
+    background-color: #e188f6;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-text {
+    text-align: center;
+}
+
+.fintle-brand {
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: #000000;
+    line-height: normal;
+}
+
+.smart-accounting {
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 8px;
+    color: #000000;
+    line-height: normal;
+    margin-top: 2px;
+}
+
+/* Invoice Details */
+.invoice-details {
+    position: absolute;
+    left: 193px;
+    top: 20px;
+}
+
+.detail-row {
+    position: absolute;
+    display: flex;
+    gap: 10px;
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    font-size: 10px;
+    line-height: 0;
+    white-space: nowrap;
+}
+
+.invoice-no-row {
+    top: 6px;
+}
+
+.customer-row {
+    top: 23px;
+}
+
+.date-row {
+    top: 40px;
+}
+
+.detail-label {
+    color: #000000;
+}
+
+.detail-value {
+    color: #8b8b8b;
+}
+
+/* Separators */
+.separator {
+    position: absolute;
+    height: 1px;
+    background-color: #e1e6f6;
+}
+
+.separator-1 {
+    left: 13.5px;
+    top: 80.5px;
+    width: 312.5px;
+}
+
+.separator-2 {
+    left: 50%;
+    top: 116px;
+    transform: translateX(-50%);
+    width: 314.5px;
+}
+
+.separator-3 {
+    left: 12px;
+    top: 244.5px;
+    width: 314.5px;
+}
+
+/* Table Headers */
+.table-headers {
+    position: absolute;
+    top: 100px;
+    display: flex;
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    color: #000000;
+    line-height: 0;
+    white-space: nowrap;
+}
+
+.header-item {
+    position: absolute;
+    left: 25px;
+    transform: translateY(-50%);
+}
+
+.header-qty {
+    position: absolute;
+    left: 104px;
+    transform: translateY(-50%);
+}
+
+.header-rate {
+    position: absolute;
+    left: 159px;
+    transform: translateY(-50%);
+}
+
+.header-tax {
+    position: absolute;
+    left: 232px;
+    transform: translateY(-50%);
+}
+
+.header-total {
+    position: absolute;
+    left: 287px;
+    transform: translateY(-50%);
+}
+
+/* Table Data */
+.table-data {
+    position: absolute;
+    top: 129px;
+    left: 18px;
+}
+
+.data-row {
+    position: absolute;
+    display: flex;
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    font-size: 10px;
+    color: #8b8b8b;
+    line-height: 0;
+    white-space: nowrap;
+}
+
+.television-row {
+    top: 6px;
+}
+
+.mobile-row {
+    top: 33px;
+}
+
+.smart-tv-row {
+    top: 58px;
+}
+
+.electronics-row {
+    top: 85px;
+}
+
+.data-item {
+    position: absolute;
+    left: 0;
+    transform: translateY(-50%);
+}
+
+.data-qty {
+    position: absolute;
+    transform: translateY(-50%);
+}
+
+.television-row .data-qty,
+.smart-tv-row .data-qty {
+    left: 93px;
+}
+
+.mobile-row .data-qty,
+.electronics-row .data-qty {
+    left: 90px;
+}
+
+.data-rate {
+    position: absolute;
+    left: 136px;
+    transform: translateY(-50%);
+}
+
+.data-tax {
+    position: absolute;
+    left: 214px;
+    transform: translateY(-50%);
+}
+
+.data-total {
+    position: absolute;
+    left: 265px;
+    transform: translateY(-50%);
+}
+
+/* Calculations */
+.calculations {
+    position: absolute;
+    top: 266px;
+}
+
+.calc-row {
+    position: absolute;
+    display: flex;
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 0;
+    white-space: nowrap;
+}
+
+.subtotal-row {
+    top: 7px;
+}
+
+.shipping-row {
+    top: 30px;
+}
+
+.cgst-row {
+    top: 53px;
+}
+
+.sgst-row {
+    top: 76px;
+}
+
+.calc-label {
+    position: absolute;
+    right: 0;
+    transform: translateX(-100%) translateY(-50%);
+    color: #000000;
+    text-align: right;
+}
+
+.subtotal-row .calc-label {
+    right: 97px;
+}
+
+.shipping-row .calc-label {
+    right: 97px;
+}
+
+.cgst-row .calc-label {
+    right: 97px;
+}
+
+.sgst-row .calc-label {
+    right: 97px;
+}
+
+.calc-value {
+    position: absolute;
+    left: 261px;
+    transform: translateY(-50%);
+    color: #8b8b8b;
+}
+
+/* Dashed Separator */
+.dashed-separator {
+    position: absolute;
+    left: 14px;
+    top: 372px;
+    width: 311px;
+    height: 1px;
+    background-image: repeating-linear-gradient(
+        to right,
+        #595959,
+        #595959 5px,
+        transparent 5px,
+        transparent 10px
+    );
+}
+
+/* Total Amount */
+.total-amount {
+    position: absolute;
+    top: 393px;
+    left: 166px;
+    display: flex;
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 0;
+    white-space: nowrap;
+}
+
+.total-label {
+    position: absolute;
+    left: 0;
+    transform: translateY(-50%);
+    color: #000000;
+}
+
+.total-value {
+    position: absolute;
+    left: 93px;
+    transform: translateY(-50%);
+    color: #8b8b8b;
+}
+
+/* Responsive adjustments */
+@media (max-width: 400px) {
+    .invoice-container {
+        width: 100%;
+        max-width: 339px;
+        margin: 0 auto;
+    }
+    
+    .invoice-border {
+        width: 100%;
+    }
+}
+
+@media (min-width: 401px) {
+    .invoice-container {
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        border-radius: 5px;
+    }
+}
